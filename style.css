@@ -1,0 +1,89 @@
+/* General Styling */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #4b79a1, #283e51);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+}
+
+/* Status Text */
+#status {
+  font-size: 1.3em;
+  margin-bottom: 15px;
+}
+
+/* Game Board */
+#board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background: rgba(255, 255, 255, 0.15);
+  font-size: 2.5em;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Hover Effect */
+.cell:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Winner Highlight */
+.winner {
+  background-color: #2ecc71 !important;
+}
+
+/* Reset Button */
+button {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1em;
+  cursor: pointer;
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+button:hover {
+  background-color: #c0392b;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  #board {
+    grid-template-columns: repeat(3, 80px);
+  }
+  .cell {
+    width: 80px;
+    height: 80px;
+    font-size: 2em;
+  }
+}
+
+h1 {
+  margin-bottom: 10px;
+  font-size: 2.3em;
+  letter-spacing: 2px;
+  text-shadow: 0 0 12px #00f2ff, 0 0 20px #00d4ff;
+  color: #ffffff;
+}
+
